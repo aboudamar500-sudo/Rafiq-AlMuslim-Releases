@@ -1,8 +1,1 @@
-{
-  "versionCode": 22,
-  "versionName": "1.12",
-  "downloadUrl": "https://github.com/aboudamar500-sudo/Rafiq-AlMuslim-Releases/releases/download/v1.12/app-release.apk",
-  "notes": "إضافة شاشة عن التطبيق وروابط الموقع الرسمي وسياسة الخصوصية والتحديثات.",
-  "privacyPolicyUrl": "https://aboudamar500-sudo.github.io/RafiqAlMuslim-Privacy/",
-  "websiteUrl": "https://aboudamar500-sudo.github.io/RafiqAlMuslim-Website/"
-}
+{"versionCode":23,"versionName":"1.13","downloadUrl":"https://github.com/aboudamar500-sudo/Rafiq-AlMuslim-Releases/releases/download/v1.13/app-release.apk","notes":"إضافة الحسابات السحابية عبر Supabase والاستغناء عن الحسابات المحلية، وإزالة ميزة التلاوة الصوتية والقراء، مع تحسينات داخلية.","privacyPolicyUrl":"https://aboudamar500-sudo.github.io/RafiqAlMuslim-Privacy/","websiteUrl":"https://aboudamar500-sudo.github.io/RafiqAlMuslim-Website/"}
